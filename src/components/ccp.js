@@ -229,7 +229,7 @@ const Ccp = () => {
                     region: region,
                     loginPopup: true,               // Enable login popup for SAML authentication
                     loginPopupAutoClose: true,      // Auto-close popup after SAML login
-                    loginUrl: connectUrl + "/connect/login", // SAML login URL
+                    loginUrl: "https://launcher.myapps.microsoft.com/api/signin/d02071bb-7bed-48ba-8285-b12664f575ed?tenantId=599e51d6-2f8c-4347-8e59-1f795a51a98c&RelayState=https://us-west-2.console.aws.amazon.com/connect/federate/c57f93bd-4420-4f22-b560-a9bdde61a248?destination=%2Fconnect%2Fagent-app-v2", // SAML login URL
                     softphone: {
                         allowFramedSoftphone: true,
                         disableRingtone: false

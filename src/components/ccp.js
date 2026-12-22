@@ -333,9 +333,9 @@ const Ccp = () => {
 return (
     <main style={{ display: 'flex', gap: '8px', overflowX: 'auto' }}>
         <div id="ccp-container" style={{ minWidth: '400px', height: '600px' }}></div>
-        <div id="chatroom" style={{ minWidth: '400px', height: '600px' }}></div>
-
-
+        <div id="chatroom" style={{ minWidth: '400px', height: '600px' }}>
+            <Chatroom session={agentChatSessionState} />
+        </div>
         <div id="customerprofiles-container" style={{ minWidth: '400px', height: '600px' }}></div>
         <div id="cases-container" style={{ minWidth: '400px', height: '600px' }}></div>
         <div id="wisdom-container" style={{ minWidth: '400px', height: '600px' }}></div>
